@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ThuVien\\ThuVienDTU\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ThuVien\\ThuVienDTU\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|d:\\thuvien\\thuviendtu\\thuviendtu\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\trangchu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\trangchu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\trangchu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\trangchu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\dangnhap.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\dangnhap.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\dangky.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\dangky.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\dangky.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\dangky.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\css\\css_trangchu.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\css\\css_trangchu.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|D:\\ThuVien\\ThuVienDTU\\thuviendtu\\lopketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\lopketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ThuVien\\ThuVienDTU\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 208,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "SQLQuery1.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-25T06:55:45.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DangNhap.aspx",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\DangNhap.aspx",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DangNhap.aspx",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\DangNhap.aspx",
+              "RelativeToolTip": "ThuVienDTU\\DangNhap.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-25T06:24:10.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DangKy.aspx.cs",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DangKy.aspx.cs",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\DangKy.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:21:47.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\Web.config",
+              "RelativeDocumentMoniker": "ThuVienDTU\\Web.config",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\Web.config",
+              "RelativeToolTip": "ThuVienDTU\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-25T04:33:32.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "css_trangchu.css",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\CSS\\css_trangchu.css",
+              "RelativeDocumentMoniker": "ThuVienDTU\\CSS\\css_trangchu.css",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\CSS\\css_trangchu.css",
+              "RelativeToolTip": "ThuVienDTU\\CSS\\css_trangchu.css",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAowLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T06:18:04.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrangChu.aspx.cs",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\TrangChu.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\TrangChu.aspx.cs",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\TrangChu.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\TrangChu.aspx.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T06:49:56.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\Site.Master.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\Site.Master.cs",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\Site.Master.cs",
+              "RelativeToolTip": "ThuVienDTU\\Site.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T06:49:20.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LopKetNoi.cs",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\LopKetNoi.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\LopKetNoi.cs",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\LopKetNoi.cs",
+              "RelativeToolTip": "ThuVienDTU\\LopKetNoi.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAYwO0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T06:46:35.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\SQLQuery1.sql",
+              "ToolTip": "SQLQuery1.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-20T06:40:21.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DangKy.aspx",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DangKy.aspx",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx",
+              "RelativeToolTip": "ThuVienDTU\\DangKy.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-20T06:32:44.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrangChu.aspx",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\TrangChu.aspx",
+              "RelativeDocumentMoniker": "ThuVienDTU\\TrangChu.aspx",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\TrangChu.aspx",
+              "RelativeToolTip": "ThuVienDTU\\TrangChu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-20T06:28:22.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\Site.Master",
+              "RelativeDocumentMoniker": "ThuVienDTU\\Site.Master",
+              "ToolTip": "D:\\ThuVien\\ThuVienDTU\\ThuVienDTU\\Site.Master",
+              "RelativeToolTip": "ThuVienDTU\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-20T06:27:57.796Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 187,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
